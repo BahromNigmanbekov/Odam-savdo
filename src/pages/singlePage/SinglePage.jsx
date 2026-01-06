@@ -8,16 +8,15 @@ function SinglePage() {
   const [data, setData] = useState(null);
   const [mainImg, setMainImg] = useState(null);
 
-  // BUY FORM STATE
+
   const [showForm, setShowForm] = useState(false);
   const [name, setName] = useState("");
   const [surname, setSurname] = useState("");
   const [address, setAddress] = useState("");
 
-  // 🔢 QUANTITY
+
   const [quantity, setQuantity] = useState(1);
 
-  // 🔐 TELEGRAM
   const BOT_TOKEN = "8574173242:AAEfPHShrYrtwQuDS7I6Ts7shGv-U3BGG04";
   const CHAT_ID = "6877805958";
 
@@ -31,7 +30,6 @@ function SinglePage() {
       .catch((err) => console.log(err));
   }, [id]);
 
-  // SEND TO TELEGRAM
   const sendToTelegram = () => {
     if (!name || !surname || !address) {
       alert("Iltimos barcha maydonlarni to‘ldiring");
