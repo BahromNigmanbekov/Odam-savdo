@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import "./SinglePage.css";
+import "./singlePage.css";
 import { useParams } from "react-router-dom";
 
 function SinglePage() {
