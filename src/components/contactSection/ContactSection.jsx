@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { BiStore } from "react-icons/bi";
-import "./ContactSection.css";
+import "./contactSection.css";
 import { LuPhone } from "react-icons/lu";
 import { HiOutlineMail } from "react-icons/hi";
 import soft from "../../assets/bag.jpg"
